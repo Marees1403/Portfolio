@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marees R - Portfolio</title>
+  <style>
+    {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #f0f2f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      margin: 0 20px;
+      font-size: 1em;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section:nth-of-type(even) {
+      background-color: #ffffff;
+    }
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #333;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background-color: #2575fc;
+      margin-top: 8px;
+      border-radius: 2px;
+    }
+
+    .about {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .about p {
+      max-width: 700px;
+      font-size: 1.1em;
+      line-height: 1.8;
+    }
+
+    .cards-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+      margin-bottom: 15px;
+      color: #2575fc;
+    }
+    ul {
+      list-style: none;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 1.1em;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background-color: #2575fc;
+      color: #fff;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+    .btn:hover {
+      background-color: #1a5edb;
+    }
+
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 50px;
+    }
+
+    @media(max-width: 768px){
+      header h1 {
+        font-size: 2em;
+      }
+      section {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Marees R</h1>
+  <p>Pre-final Year College Student | Software Developer</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>Hello! I'm Marees R, a passionate pre-final year college student with interest in software development, Data Engineering, and innovative projects. I love learning new skills and collaborating with others to build impactful solutions. Let's connect and create something awesome together!</p>
+</section>
+
+<section id="skills">
+  <h2>Skills & Technologies</h2>
+  <div class="cards-container">
+    <div class="card">
+      <h3>Programming</h3>
+      <ul>
+        <li>Java, Python, C++</li>
+        <li>JavaScript, HTML, CSS</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Frameworks & Tools</h3>
+      <ul>
+        <li>React</li>
+        <li>Git, VS Code</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Other Skills</h3>
+      <ul>
+        <li>Problem Solving using DSA</li>
+        <li>AWS services</li>
+        <li>Video Editing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="cards-container">
+    <div class="card">
+      <h3>Fitness Tracker</h3>
+      <p>An intuitive web app to manage personal health records efficiently using JAVA and MySQL.</p>
+    </div>
+    <div class="card">
+      <h3>WaterWise</h3>
+      <p>A hardware project to estimate the quality of the water.</p>
+    </div>
+    <div class="card">
+      <h3>Underwater Object Detection </h3>
+      <p>A Website to detect the objects in the degrated underwater images using Python.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="cards-container">
+    <div class="card">
+      <h3>Mepco Schlenk Engineering College</h3>
+      <p>B.E in Computer Science, Pre-final Year</p>
+      <p>CGPA : 8.80 (till 4 semester)</p>
+    </div>
+    <div class="card">
+      <h3>VNUAPT Matric Higher Secondary School</h3>
+      <p>Percentage : 95.75%</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-info">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:mareesrevan@gmail.com" style="color:#2575fc;">mareesrevan@gmail.com</a></p>
+  <p>Phone : +91 85258 42427</p>
+  <p>GitHub : https://
+  <p>LinkedIn : <a href="https://linkedin.com/in/mareesr" target="_blank" style="color:#2575fc;">linkedin.com/in/mareesr</a></p>
+  <a class="btn" href="mailto:mareesrevan@gmail.com">Send Email</a>
+</section>
+
+<footer>
+  <p>&copy; 2025 Marees R. | All rights reserved.</p>
+</footer>
+
+</body>
+</html>
